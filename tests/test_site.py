@@ -64,16 +64,21 @@ class PortfolioTests(unittest.TestCase):
         self.assertIn("No on-device English voice", self.html)
         self.assertIn("not the original recorded voiceover", self.html)
 
-    def test_planned_projects_do_not_link_to_nonexistent_repositories(self):
+    def test_built_projects_report_evidence_without_private_repo_links(self):
         project_cards = [
             attrs for tag, attrs in self.page.elements
             if tag == "article" and "project" in attrs.get("class", "").split()
         ]
         self.assertEqual(len(project_cards), 3)
-        self.assertEqual(self.html.count("Planned &middot; not yet built"), 2)
-        self.assertIn("Local baseline built &middot; not yet published", self.html)
+        self.assertEqual(self.html.count("New &middot; v0."), 3)
+        self.assertNotIn("not yet built", self.html)
         self.assertIn("60 AI-drafted questions", self.html)
         self.assertIn("all labels remain unreviewed", self.html)
+        self.assertIn("no LLM evaluated", self.html)
+        self.assertIn("inconclusive", self.html)
+        self.assertIn("private repositories pending review", self.html)
+        self.assertIn('href="#projects"', self.html)
+        # Repositories are private until review; links would 404 for visitors.
         repo_links = [
             attrs["href"] for _, attrs in self.page.elements
             if attrs.get("href", "").startswith("https://github.com/aravindhsrinivasan/")

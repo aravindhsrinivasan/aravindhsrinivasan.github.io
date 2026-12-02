@@ -26,9 +26,9 @@ Before publishing, check desktop and mobile layouts, keyboard tabs, all role-len
 
 ## Project status
 
-The documentation copilot has a local extractive baseline evaluated on 60 AI-drafted questions. All labels remain unreviewed: this is ungated development evidence, not a launch claim. The optional SDK stage is implemented, but live evaluation is pending. The triage agent and model-routing comparison remain planned. Supporting repositories are not public yet; add links only after publication.
+All three projects are built and versioned (December 2026): the documentation copilot (v0.1, extractive baseline on 60 AI-drafted questions), the support triage agent (v0.1, 37 fictional tickets, no LLM evaluated) and the cost router (copilot v0.2, frozen on 30 development questions and scored once on 30 held-out questions; quality result inconclusive). All labels remain unreviewed: this is ungated development evidence, not a launch claim. The repositories are private pending review; add repository links to the cards only after they are made public, and update the project-card test at the same time.
 
-The career facts are owner-supplied in the personal pitch. The project status comes from the local copilot's dated 2026-11-24 baseline report and implementation verification. Do not turn target outcomes into achieved results, or reintroduce workplace measurements without public evidence or explicit disclosure clearance.
+The career facts are owner-supplied in the personal pitch. Project numbers come from the dated evaluation reports in each repository (copilot baseline 2026-11-24; triage agent and router 2026-12-02). Do not turn target outcomes into achieved results, or reintroduce workplace measurements without public evidence or explicit disclosure clearance.
 
 Professional experience is presented separately from personal projects. No employer source code, datasets or confidential artifacts belong in this repository.
 
